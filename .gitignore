@@ -1,0 +1,48 @@
+
+oracleJdk-27/
+flutter_application_1/oracleJdk-27/
+
+**/oracleJdk-27/
+.env
+.env.*
+
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/coverage/
+**/android/.gradle/
+**/ios/Pods/
+**/oracleJdk-27/
+
+# Secrets and local configuration
+.env
+.env.*
+
+# IDE
+.idea/
+*.iml
+
+# Android local configuration
+android/local.properties
+
+# iOS generated files
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+
+# Generated Android files
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# Flutter local and generated files
+**/android/local.properties
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/windows/flutter/ephemeral/
+**/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+**/*.iml
+**/.idea/
